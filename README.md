@@ -81,13 +81,6 @@ L'ordinateur utilise l'algorithme **Minimax** (profondeur 5). Le niveau dépend 
 
 Le jeu en réseau repose sur un **serveur autoritaire** : seul le serveur applique les coups, détecte la victoire ou l'égalité et diffuse le plateau. Le client se contente d'envoyer la colonne choisie. Un seul adversaire peut se connecter à la fois. Le package `reseau` est adapté du code fourni *JeuReseauSimple*.
 
-## Limites connues
 
-* Le calcul du coup de l'ordinateur s'exécute sur le thread de l'interface : l'écran peut se figer brièvement à haut niveau.
-* Le jeu en réseau suppose un réseau local (pas de traversée de NAT) et que le port 2000 est autorisé par le pare-feu.
-* Le plateau est affiché en plein écran ; il est conçu pour un écran d'au moins 780 pixels de hauteur.
 
-## Pistes d'amélioration
-
-Base de données de joueurs et classement, niveaux de difficulté supplémentaires (profondeur de Minimax variable), animations et habillage graphique — voir la section *Améliorations possibles* du rapport.
 
